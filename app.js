@@ -1,0 +1,10 @@
+const but1 = document.getElementById("but1");
+but1.innerHTML = "<h1>	🚀Start Game</h1>";
+const but2 = document.getElementById("but2");
+but2.innerHTML = "<h2>🛒 Add to Cart</h2>";
+const but3 = document.querySelector("#but3");
+but3.innerText = "🎵 Play Music";
+const but4 = document.querySelector("#but4");
+but4.innerText = "📩 Send Message";
+const but5 = document.querySelector(".lastbutton");
+but5.innerHTML = "<strong>🔒 Login</strong>";
